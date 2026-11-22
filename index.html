@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funky Games</title>
+<meta name="description" content="Funky Games – casual mobile games for Android. Privacy Policy, Terms of Use and data deletion information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b1530; --muted:#5b5670; --bg:#fffaf2; --card:#ffffff;
+    --pink:#ff4f8b; --yellow:#ffc531; --teal:#14c2a8; --purple:#6c3cf0;
+    --line:#ece6da;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+  a{color:var(--purple)}
+  header{position:sticky;top:0;z-index:10;background:rgba(255,250,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;flex-wrap:wrap}
+  .logo{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:26px;text-decoration:none;color:var(--ink);letter-spacing:-.5px}
+  .logo span{color:var(--pink)}
+  nav{display:flex;gap:18px;flex-wrap:wrap}
+  nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+  nav a:hover{color:var(--pink)}
+  .hero{max-width:1080px;margin:0 auto;padding:72px 20px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .hero h1{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1.02;margin:0 0 18px;letter-spacing:-1px}
+  .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{font-size:19px;color:var(--muted);margin:0 0 26px;max-width:46ch}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:13px 22px;border-radius:999px;font-weight:600}
+  .blob{aspect-ratio:1;border-radius:36px;background:var(--yellow);position:relative;overflow:hidden;box-shadow:0 20px 0 -6px var(--pink)}
+  .blob svg{width:100%;height:100%;display:block}
+  section{max-width:1080px;margin:0 auto;padding:56px 20px}
+  h2{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:36px;margin:0 0 8px;letter-spacing:-.5px}
+  .lede{color:var(--muted);margin:0 0 28px}
+  .games{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+  .game{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+  .game .ic{width:52px;height:52px;border-radius:14px;margin-bottom:14px;display:grid;place-items:center;font-family:"Baloo 2";font-weight:800;color:#fff;font-size:22px}
+  .game h3{margin:0 0 4px;font-size:17px}
+  .game p{margin:0;color:var(--muted);font-size:14px}
+  .legal{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px clamp(20px,5vw,56px)}
+  .legal h3{font-size:19px;margin:30px 0 8px}
+  .legal p,.legal li{color:#2d2842}
+  .legal ul{padding-left:22px}
+  .meta{font-size:14px;color:var(--muted);margin-bottom:20px}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#faf6ee}
+  .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .contact div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+  .contact b{display:block;margin-bottom:4px}
+  footer{border-top:1px solid var(--line);margin-top:40px}
+  footer .bar{font-size:14px;color:var(--muted)}
+  @media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.blob{max-width:320px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#top">Funky<span>Games</span></a>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Use</a>
+      <a href="#data-deletion">Data Deletion</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Small games.<br><em>Big fun.</em></h1>
+    <p>Funky Games is an independent studio making casual driving, construction and action games for Android.</p>
+    <a class="btn" href="#games">See our games</a>
+  </div>
+  <div class="blob" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <rect width="200" height="200" fill="#ffc531"/>
+      <circle cx="160" cy="40" r="22" fill="#fff" opacity=".6"/>
+      <path d="M0 150 Q50 120 100 145 T200 135 V200 H0Z" fill="#14c2a8"/>
+      <g transform="translate(40 92)">
+        <rect x="10" y="20" width="96" height="34" rx="8" fill="#ff4f8b"/>
+        <rect x="52" y="0" width="40" height="28" rx="6" fill="#6c3cf0"/>
+        <rect x="60" y="6" width="24" height="14" rx="3" fill="#cfe9ff"/>
+        <path d="M10 30 L-14 44 L-8 56 L12 46Z" fill="#1b1530"/>
+        <circle cx="32" cy="58" r="14" fill="#1b1530"/><circle cx="32" cy="58" r="6" fill="#ffc531"/>
+        <circle cx="86" cy="58" r="14" fill="#1b1530"/><circle cx="86" cy="58" r="6" fill="#ffc531"/>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<section id="games">
+  <h2>Our games</h2>
+  <p class="lede">Simple to pick up, hard to put down.</p>
+  <div class="games">
+    <div class="game"><div class="ic" style="background:#ff4f8b">MT</div><h3>Monster Truck Race 3D</h3><p>Crush, jump and race huge trucks across wild tracks.</p></div>
+    <div class="game"><div class="ic" style="background:#6c3cf0">RC</div><h3>Road Construction 3D</h3><p>Drive real machines and build roads from the ground up.</p></div>
+    <div class="game"><div class="ic" style="background:#14c2a8">SD</div><h3>Snow Dozer</h3><p>Clear snowy roads with a powerful plough.</p></div>
+    <div class="game"><div class="ic" style="background:#ffb300">PS</div><h3>Paint Shooter</h3><p>Splash colour everywhere in this paint-blasting arcade game.</p></div>
+    <div class="game"><div class="ic" style="background:#1b1530">DI</div><h3>Dozer Inc</h3><p>Run your own bulldozer business.</p></div>
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="legal">
+    <h2>Privacy Policy</h2>
+    <p class="meta">Effective date: 22 November 2026 · Applies to all Funky Games apps on Google Play</p>
+
+    <p>This Privacy Policy explains how Funky Games ("we", "us", "our") handles information when you play our mobile games (the "Apps"). By using the Apps you agree to this policy. If you do not agree, please do not use the Apps.</p>
+
+    <h3>1. Who we are</h3>
+    <p>Funky Games is an independent game developer. You can reach us at <a href="mailto:funkygames201@gmail.com">funkygames201@gmail.com</a> (funkygames201@gmail.com).</p>
+
+    <h3>2. Information we collect</h3>
+    <p>We do not ask you to create an account, and we do not ask for your name, email address, phone number, contacts, photos or precise location inside our games.</p>
+    <p>Our games are built with the Unity engine and may include third-party services for advertising and analytics. These services may automatically collect limited information such as:</p>
+    <ul>
+      <li>Device information (device model, operating system version, language, screen size).</li>
+      <li>Advertising ID (Google Advertising ID) and similar device identifiers.</li>
+      <li>IP address and approximate (country/city-level) location derived from it.</li>
+      <li>Gameplay and usage data (sessions, levels reached, crashes, performance).</li>
+      <li>Ad interaction data (ads shown, clicked or watched).</li>
+    </ul>
+    <p>Game progress and settings are stored locally on your device.</p>
+
+    <h3>3. How information is used</h3>
+    <ul>
+      <li>To run, maintain and improve the games and fix crashes.</li>
+      <li>To show advertisements that keep our games free, including personalised ads where you have allowed them.</li>
+      <li>To measure ad performance and prevent fraud.</li>
+      <li>To understand how players use our games, in aggregate.</li>
+    </ul>
+    <p>We do not sell your personal information.</p>
+
+    <h3>4. Third-party services</h3>
+    <p>Our Apps may use the services below. Each has its own privacy policy describing how it processes data:</p>
+    <table>
+      <tr><th>Service</th><th>Purpose</th><th>Privacy policy</th></tr>
+      <tr><td>Unity (engine, Unity Analytics, Unity Ads)</td><td>Game engine, analytics, advertising</td><td><a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></td></tr>
+      <tr><td>Google AdMob</td><td>Advertising</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+      <tr><td>Google Play Services</td><td>App distribution and core services</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+      <tr><td>Firebase / Google Analytics for Firebase</td><td>Analytics and crash reporting</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+    </table>
+
+    <h3>5. Your choices</h3>
+    <ul>
+      <li><b>Personalised ads:</b> you can reset or delete your Advertising ID, or opt out of ads personalisation, in your Android device settings (Settings → Google → Ads, or Settings → Privacy → Ads).</li>
+      <li><b>Consent:</b> where required by law (for example in the EEA, UK or Switzerland), we ask for your consent before personalised ads are shown, and you can change your choice at any time.</li>
+      <li><b>Uninstalling:</b> uninstalling an App deletes the game data stored on your device.</li>
+    </ul>
+
+    <h3>6. Children's privacy</h3>
+    <p>Our games are general-audience games. We do not knowingly collect personal information from children under 13 (or the minimum age in your country). Where a player may be a child, we configure our advertising partners to serve only non-personalised, family-appropriate ads and to limit data collection as required by laws such as COPPA and GDPR-K. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
+
+    <h3>7. Data retention</h3>
+    <p>We do not keep personal data on our own servers. Data collected by third-party services is kept according to their own retention policies. Anonymous, aggregated statistics may be kept longer.</p>
+
+    <h3>8. Security</h3>
+    <p>We keep our games and the software libraries in them up to date and use the security measures offered by our service providers. No method of transmission or storage is completely secure, but we work to protect your information.</p>
+
+    <h3>9. Your rights</h3>
+    <p>Depending on where you live, you may have the right to access, correct, delete or object to processing of your personal data. To make a request, email us at the address above. See also <a href="#data-deletion">Data Deletion</a>.</p>
+
+    <h3>10. International transfers</h3>
+    <p>Our service providers may process data in countries other than your own. Where required, they use appropriate safeguards for these transfers.</p>
+
+    <h3>11. Changes to this policy</h3>
+    <p>We may update this policy from time to time. The new version will be posted on this page with a new effective date.</p>
+
+    <h3>12. Contact</h3>
+    <p>Questions about this policy: <a href="mailto:funkygames201@gmail.com">funkygames201@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="terms">
+  <div class="legal">
+    <h2>Terms of Use</h2>
+    <p class="meta">Effective date: 22 November 2026</p>
+
+    <p>These Terms of Use ("Terms") govern your use of the games published by Funky Games (the "Apps"). By downloading or playing an App you agree to these Terms.</p>
+
+    <h3>1. Licence</h3>
+    <p>We grant you a personal, limited, non-exclusive, non-transferable, revocable licence to download and use the Apps on devices you own or control, for your own non-commercial entertainment.</p>
+
+    <h3>2. Restrictions</h3>
+    <p>You agree not to:</p>
+    <ul>
+      <li>copy, modify, decompile, reverse-engineer or create derivative works of the Apps, except where the law allows it;</li>
+      <li>use cheats, hacks, bots or unauthorised third-party software;</li>
+      <li>interfere with the Apps' advertising, security or servers;</li>
+      <li>use the Apps for any unlawful purpose.</li>
+    </ul>
+
+    <h3>3. Intellectual property</h3>
+    <p>The Apps and all content in them (graphics, sound, code, names and logos) belong to Funky Games or its licensors and are protected by intellectual property laws.</p>
+
+    <h3>4. Advertising and purchases</h3>
+    <p>The Apps are free and supported by advertising. If an App offers optional in-app purchases, they are processed by Google Play under Google Play's terms, and refunds follow Google Play's refund policy.</p>
+
+    <h3>5. Third-party services</h3>
+    <p>The Apps may contain ads or links to third-party services. We are not responsible for third-party content, products or practices.</p>
+
+    <h3>6. Disclaimer</h3>
+    <p>The Apps are provided "as is" and "as available", without warranties of any kind. We do not guarantee that the Apps will be uninterrupted, error-free or always available.</p>
+
+    <h3>7. Limitation of liability</h3>
+    <p>To the fullest extent permitted by law, Funky Games is not liable for any indirect, incidental or consequential damages arising from your use of the Apps. Nothing in these Terms limits liability that cannot be limited by law.</p>
+
+    <h3>8. Changes and termination</h3>
+    <p>We may update the Apps or these Terms at any time. Continued use after changes means you accept the updated Terms. We may suspend or end your access if you break these Terms.</p>
+
+    <h3>9. Governing law</h3>
+    <p>These Terms are governed by the laws of Pakistan, without affecting any mandatory consumer protection rights you have in your country of residence.</p>
+
+    <h3>10. Contact</h3>
+    <p><a href="mailto:funkygames201@gmail.com">funkygames201@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="data-deletion">
+  <div class="legal">
+    <h2>Data Deletion</h2>
+    <p class="meta">How to delete your data from Funky Games apps</p>
+    <p>Our games do not require an account, and we do not store your personal data on our own servers.</p>
+    <h3>Delete data on your device</h3>
+    <p>Uninstall the game, or go to <b>Settings → Apps → [game name] → Storage → Clear data</b>. This removes all game progress and settings.</p>
+    <h3>Delete advertising and analytics data</h3>
+    <p>Reset or delete your Advertising ID in your Android settings. This breaks the link between you and data that ad partners have collected.</p>
+    <h3>Ask us to delete data</h3>
+    <p>Email <a href="mailto:funkygames201@gmail.com">funkygames201@gmail.com</a> with the subject <b>"Data deletion request"</b> and the name of the game. We will reply within 30 days and pass deletion requests on to our third-party partners where they apply.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="lede">Bug reports, feedback, business enquiries or privacy questions — we read every message.</p>
+  <div class="contact">
+    <div><b>Email</b><a href="mailto:funkygames201@gmail.com">funkygames201@gmail.com</a></div>
+    <div><b>Google Play</b>Find us on Google Play as <i>The Funky Games</i>.</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="bar">
+    <span>© 2026 Funky Games. All rights reserved.</span>
+    <span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#data-deletion">Data deletion</a></span>
+  </div>
+</footer>
+</body>
+</html>
